@@ -2,8 +2,7 @@
 
 ## 1. 适用范围
 
-- 目标运行时：ComfyUI 活动环境 `E:\ComfyUI\.kano\venv\Scripts\python.exe`
-  （Python 3.13.5 + NumPy **2.3.2** + torch 2.14.1+cu130）。
+- 开发者ComfyUI 活动环境：Python 3.13.5 + NumPy **2.3.2** + torch 2.14.1+cu130。
   **不降级 NumPy、不修改任何 pip 包。**
 - 生效时机：ComfyUI `main.py` 在加载任何自定义节点之前调用各节点的
   `prestartup_script.py`（`execute_prestartup_script()`）。本节点的
