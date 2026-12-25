@@ -1,7 +1,5 @@
 # NumPy 2.x 兼容自定义节点（ComfyUI）
 
-目录：`E:\ComfyUI\custom_nodes\ComfyUI-Numpy2-Compat`
-
 ## 1. 适用范围
 
 - 目标运行时：ComfyUI 活动环境 `E:\ComfyUI\.kano\venv\Scripts\python.exe`
